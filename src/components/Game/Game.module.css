@@ -1,0 +1,27 @@
+.gameContainer {
+  margin: 0 auto;
+  min-width: var(--min-app-width);
+  width: 70%;
+  max-width: var(--max-app-width);
+  padding: 4rem 3rem;
+  border-radius: var(--border-radius);
+  box-shadow: inset 0 0 0 19px #ecf0fe;
+  background: var(--bg-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(4px, 1vw, 12px);
+  width: 100%;
+  justify-items: center;
+}
+
+.cardGrid > * {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--border-radius);
+}
